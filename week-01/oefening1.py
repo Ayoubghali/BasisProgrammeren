@@ -12,10 +12,20 @@ print("Hallo", naam)
 # === Oefening 1 ===
 # Maak een variabele 'leeftijd' met jouw leeftijd en print deze uit.
 
+naam = "Ayoub"
+print ("Hallo, Ayoub")
 
 # === Oefening 2 ===
 # Maak drie variabelen: voornaam, achternaam en woonplaats en print deze netjes uit op 1 regel.
 
+naam = "Ayoub"
+print ("Hallo, Ayoub")
+
+naam = "Ayoub"
+print ("Ghali")
+
+naam = "Ayoub"
+print ("Utrecht")
 
 # === Reflectie ===
 # Hoe voelt het om Python code te lezen en uit te voeren?

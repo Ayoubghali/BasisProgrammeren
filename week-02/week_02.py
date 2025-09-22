@@ -7,8 +7,10 @@ leeftijd = int(input("Hoe oud ben je? "))
 
 if leeftijd >= 18:
     print("Je bent volwassen.")
+    print("Je mag stemmen")
 else:
     print("Je bent minderjarig.")
+    print("Ik zie je als je 18 bent :)")
 
 # === Oefening 1 ===
 # Vraag de gebruiker om een leeftijd met input() en print of iemand mag stemmen (18 jaar en ouder).
